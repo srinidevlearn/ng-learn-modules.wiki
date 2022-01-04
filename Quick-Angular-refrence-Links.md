@@ -13,10 +13,8 @@ Key concepts
 * [Services](https://angular.io/api/core/Injectable)
 
 * [Router](https://angular.io/api/router/Router)
-* [Resolvers](https://angular.io/api/router/Resolve)
-* [HttpClient](https://angular.io/api/common/http/HttpClient)
-* [HttpInterceptor](https://angular.io/api/common/http/HttpInterceptor)
 
+* [HttpClient](https://angular.io/api/common/http/HttpClient)
 
 ***
 \
