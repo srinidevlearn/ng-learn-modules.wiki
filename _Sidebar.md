@@ -16,5 +16,6 @@ Router
 * [Gaurds > CanLoad](https://angular.io/api/router/CanLoad)
 * [Gaurds > CanDeactivate](https://angular.io/api/router/CanDeactivate)
 
+HTTP
 * [HttpClient](https://angular.io/api/common/http/HttpClient)
 * [HttpInterceptor](https://angular.io/api/common/http/HttpInterceptor)
